@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
-import Orderpage from "./components/orderpage/orderpage.jsx";
+import Orderpage from "./components/orderpage/Orderpage.jsx";
 import { createBrowserRouter, Route, RouterProvider } from "react-router-dom";
 import Delivery from "./components/delivery-list/Delivery.jsx";
 
