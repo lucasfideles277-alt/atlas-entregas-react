@@ -1,0 +1,32 @@
+.filters-container {
+    display: flex;
+    padding: 0 1.875rem 0 1.875rem;
+    gap: .625rem;
+}
+
+.filters-container button {
+    padding: .3125rem .625rem .3125rem .625rem;
+    border: 2px solid #C4C5D5;
+    background-color: #FFF;
+    border-radius: 999px;
+    font-size: .75rem;
+    color: #444653;
+    transition: all 0.150s ease;
+}
+
+.filters-container button:hover {
+    padding: .3125rem .625rem .3125rem .625rem;
+    border: 2px solid #00288E;
+    background-color: #00288E;
+    border-radius: 999px;
+    font-size: .75rem;
+    color: #FFF;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.filters-container button.ativo {
+    border: 2px solid #00288E;
+    background-color: #00288E;
+    color: #FFF;
+}

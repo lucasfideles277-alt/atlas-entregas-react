@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 700;
+}
+
+header {
+    display: flex;
+    background-color: #FFF;
+    border-bottom: 2px solid #C4C5D5;
+    height: 5.625rem;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1.875rem;
+    gap: .625rem;
+}
+
+.logo {
+    display: flex;
+    background-color: #00288E;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+}
+
+.logo-text h3{
+    font-family: "Mulish", sans-serif;
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.logo-text h4{
+    font-weight: 600;
+    color: #444653;
+    font-size: 0.813rem;
+}
+
+.shift {
+    display: flex;
+    align-items: center;
+    gap: 0.313rem;
+    background-color: #F1F0FA;
+    margin-right: 1.875rem;
+    border: 2px solid #C4C5D5;
+    border-radius: 999px;
+    padding: 0.313rem 0.625rem 0.313rem 0.625rem;
+}
+
+.shift h3 {
+    font-size: 0.875rem;
+    color: #444653;
+}
+
+.circle {
+    background-color: #065F46;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 100%;
+}
