@@ -14,7 +14,7 @@ const router = createBrowserRouter([
     path: "/order",
     element: <Orderpage />,
   },
-]
+],
 {
     basename: "/atlas-entregas-react",
   }                                  
